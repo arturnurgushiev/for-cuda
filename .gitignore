@@ -1,0 +1,8 @@
+**cmake-build-debug**
+*.ipynb
+*.o
+**build**
+
+.idea
+
+.clang-format
